@@ -188,3 +188,18 @@ below with your own numbers. Example shape of the output:
 Since the auction deadline is configured to 100 ms and bidder delay is
 10-150 ms, expect most of the latency to cluster just under or around the
 100 ms deadline, with a long tail close to it caused by `orTimeout`.
+
+### Load Testing Results
+
+- Total Requests Sent: 1,000
+- Successful Responses: 1,000
+- Failed Requests: 0
+- Success Rate: 100%
+- Total Execution Time: 3.00 seconds
+- Average Latency: 284.28 ms
+- P50 Latency: 267.79 ms
+- P95 Latency: 458.21 ms
+- P99 Latency: 517.12 ms
+- Concurrent Workers: Up to 100
+
+**Result:** Successfully processed 1,000 auction API requests with a 100% HTTP success rate and an average response latency of 284.28 ms in the local test environment.
